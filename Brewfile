@@ -39,6 +39,7 @@ tap "oven-sh/bun"
 tap "paninihouse/brewer-cmd"  # Brewer X GUI app's companion command (brewer-tap-content-info)
 tap "productdevbook/tap"
 tap "sdkman/tap"
+tap "seifip/kilobat"
 tap "steveyegge/beads"
 tap "teamookla/speedtest"
 tap "tednaleid/montty"
@@ -113,6 +114,7 @@ brew "xh"                     # faster httpie
 brew "sniffnet"
 brew "tailscale"
 brew "netbirdio/tap/netbird"  # WireGuard-based mesh VPN (netbird-ui cask = GUI)
+brew "seifip/kilobat/kilobat"  # macOS network diagnostics CLI + MCP server (`kb` alias)
 
 # ===== Containers =====
 brew "colima"
