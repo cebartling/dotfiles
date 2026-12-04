@@ -54,4 +54,9 @@
 - Stop after 3 failed attempts and reassess
 - Prefer LSP (`goToDefinition`, `findReferences`) over grep. Grep/glob for discovery or when LSP can't help.
 
+## Code Review Output
+
+- Post PR review findings as inline code comments on the affected lines, not as one summary comment.
+- Check each anchor line against the PR diff first; inline comments can only sit on lines in the diff.
+
 @RTK.md
