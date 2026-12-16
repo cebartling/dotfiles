@@ -5,3 +5,7 @@
 # from bootstrap.sh and is opt-in per machine.
 
 cask "tailscale-app"
+
+# manual: TailRemote — no cask yet. DMG from https://github.com/LewisOrton/tailremote/releases/latest
+#   (Apple Silicon, macOS 13+; notarized). Copy TailRemote.app to /Applications, then grant
+#   Screen Recording + Accessibility on first launch. Swap for a cask line once one lands.
