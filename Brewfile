@@ -43,6 +43,7 @@ tap "seifip/kilobat"
 tap "steveyegge/beads"
 tap "teamookla/speedtest"
 tap "tednaleid/montty"
+tap "tednaleid/muto"
 
 # ===== Core CLI =====
 brew "bash"
@@ -129,6 +130,7 @@ brew "imagemagick"  # convert/resize images (token cost reduction)
 brew "ffmpeg-full"  # audio/video conversion & processing; the full
                             # build (extra codecs/filters + ffplay). keg-only,
                             # so zshrc prepends its bin to $path.
+cask "tednaleid/muto/muto"  # turn part of a video or an existing GIF into an animated GIF
 
 # ===== Data =====
 brew "duckdb"

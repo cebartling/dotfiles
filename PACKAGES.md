@@ -31,6 +31,7 @@ each of these comes from on Ubuntu.
 | [`steveyegge/beads`](https://github.com/steveyegge/homebrew-beads) | bd issue tracker |
 | [`teamookla/speedtest`](https://www.speedtest.net/apps/cli) | Ookla speedtest CLI |
 | [`tednaleid/montty`](https://github.com/tednaleid/montty) | montty terminal cask |
+| [`tednaleid/muto`](https://github.com/tednaleid/homebrew-muto) | Muto GIF maker cask |
 
 ### Core CLI
 
@@ -140,6 +141,7 @@ each of these comes from on Ubuntu.
 | Package | Description | Source |
 |---|---|---|
 | `imagemagick` | Image creation, conversion, and manipulation toolkit | [github.com/ImageMagick/ImageMagick](https://github.com/ImageMagick/ImageMagick) |
+| `tednaleid/muto/muto` | Turn part of a video or an existing GIF into an animated GIF (cask: app + `muto` CLI) | [github.com/tednaleid/muto](https://github.com/tednaleid/muto) |
 
 ### Data
 
