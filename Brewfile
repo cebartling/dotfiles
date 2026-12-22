@@ -28,6 +28,7 @@
 #     confluentinc/tap/cli oven-sh/bun/bun \
 #     teamookla/speedtest/speedtest detachhead/tap/rebased
 # See https://docs.brew.sh/Tap-Trust
+tap "72-hands/kilobat"
 tap "atlassian-labs/acli"
 tap "derailed/k9s"
 tap "detachhead/tap"
@@ -39,7 +40,6 @@ tap "oven-sh/bun"
 tap "paninihouse/brewer-cmd"  # Brewer X GUI app's companion command (brewer-tap-content-info)
 tap "productdevbook/tap"
 tap "sdkman/tap"
-tap "seifip/kilobat"
 tap "steveyegge/beads"
 tap "teamookla/speedtest"
 tap "tednaleid/montty"
@@ -115,7 +115,7 @@ brew "xh"                     # faster httpie
 brew "sniffnet"
 brew "tailscale"
 brew "netbirdio/tap/netbird"  # WireGuard-based mesh VPN (netbird-ui cask = GUI)
-brew "seifip/kilobat/kilobat"  # macOS network diagnostics CLI + MCP server (`kb` alias)
+brew "72-hands/kilobat/kilobat"  # macOS network diagnostics CLI + MCP server (`kb` alias)
 
 # ===== Containers =====
 brew "colima"
